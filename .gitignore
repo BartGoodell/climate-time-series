@@ -1,0 +1,15 @@
+# data & outputs
+data/
+outputs/
+*.csv
+*.parquet
+
+# notebooks checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
